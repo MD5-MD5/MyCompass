@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">My Compass</string>
+    <string name="true_north">True North</string>
+    <string name="magnetic_north">Magnetic North</string>
+    <string name="accuracy_high">Accuracy: High</string>
+    <string name="accuracy_medium">Accuracy: Medium</string>
+    <string name="accuracy_low">Calibrate</string>
+    <string name="calibrate_banner">Move phone in a figure-8 to calibrate</string>
+    <string name="no_sensor_error">Compass sensor not available on this device</string>
+</resources>
